@@ -75,3 +75,4 @@ footer a{color:var(--cream)}
   .book-in{grid-template-columns:1fr 1.1fr;align-items:start}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.preview a{color:inherit;text-decoration:underline}
