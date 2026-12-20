@@ -66,7 +66,7 @@ footer a{color:var(--cream)}
   body{padding-bottom:0}
   .sticky{display:none}
   .hero{grid-template-columns:1.3fr 1fr;padding-top:3rem}
-  .steps{grid-template-columns:repeat(4,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
   .steps li{padding:3.4rem 0 0}
   .steps li::before{top:0}
   .nervous-in{grid-template-columns:1fr 1.1fr;align-items:start}
