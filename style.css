@@ -76,3 +76,4 @@ footer a{color:var(--cream)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .preview a{color:inherit;text-decoration:underline}
+@media(max-width:759.98px){.hero{padding-bottom:2rem}.doodle{width:9rem;justify-self:start;margin-top:-.5rem}}
